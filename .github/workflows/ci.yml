@@ -5,6 +5,7 @@ on:
     branches: [main]
   pull_request:
     branches: [main]
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -57,7 +58,6 @@ jobs:
 
   ui-build:
     name: Build Astro UI
-    if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
     env:
       ASTRO_TELEMETRY_DISABLED: 1
@@ -86,38 +86,21 @@ jobs:
       - name: Build site
         run: npm run build
         working-directory: ui
+      - name: Upload Pages artifact
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: ui/dist
 
   ui-deploy:
     name: Deploy Astro UI
-    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
-    needs: python-build
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: [python-build, ui-build]
     runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - name: Checkout code
-        uses: actions/checkout@v7
-      - name: Set up Python
-        uses: actions/setup-python@v7
-        with:
-          python-version: '3.14'
-      - name: Set up Node.js
-        uses: actions/setup-node@v7
-        with:
-          node-version: 24
-          cache: 'npm'
-          cache-dependency-path: ui/package-lock.json
-      - name: Install dependencies
-        run: npm ci
-        working-directory: ui
-      - name: Build site
-        run: npm run build
-        working-directory: ui
-      - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v5
-        with:
-          path: ui/dist
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
