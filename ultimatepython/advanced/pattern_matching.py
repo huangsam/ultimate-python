@@ -215,7 +215,7 @@ def process_json_data(data: object) -> str:
         case {"type": "user", "name": name}:
             # Match user without age
             return f"User {name} with unknown age"
-        case {"type": "product", "name": name, "price": price} if price > 0:
+        case {"type": "product", "name": name, "price": (int() | float()) as price} if price > 0:
             return f"Product {name} costs ${price}"
         case {"type": "product", "name": name, "price": price}:
             return f"Product {name} has invalid price: {price}"
