@@ -16,12 +16,12 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@lucide/astro": "^1.83.0",
-    "astro": "^7.4.13"
+    "@lucide/astro": "^1.95.0",
+    "astro": "^7.5.3"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.10",
-    "@biomejs/biome": "2.6.9",
+    "@biomejs/biome": "2.6.11",
     "typescript": "^6.0.3"
   },
   "allowScripts": {
