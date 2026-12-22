@@ -11,6 +11,7 @@ import glob
 import os
 import re
 import sys
+from collections import Counter
 
 
 def extract_headings(filepath: str) -> list[int]:
@@ -51,7 +52,7 @@ def main() -> int:
 
     main_headings = extract_headings(main_readme)
     main_links = extract_links(main_readme)
-    main_targets = {target for _, target in main_links}
+    main_target_counts = Counter(target for _, target in main_links)
     main_lessons = get_lesson_links(main_links)
 
     other_readmes = sorted(glob.glob(os.path.join(root_dir, "README.*.md")))
@@ -63,7 +64,7 @@ def main() -> int:
         name = os.path.basename(readme)
         headings = extract_headings(readme)
         links = extract_links(readme)
-        targets = {target for _, target in links}
+        target_counts = Counter(target for _, target in links)
         lessons = get_lesson_links(links)
 
         # 1. Heading structure check
@@ -73,12 +74,14 @@ def main() -> int:
             print(f"  Found heading levels:    {headings}")
             failed = True
 
-        # 2. Content link targets check
-        missing_targets = main_targets - targets
+        # 2. Content link targets check (including duplicate counts)
+        missing_targets = main_target_counts - target_counts
         if missing_targets:
             print(f"FAIL: {name} is missing the following links:")
             for target in sorted(missing_targets):
-                print(f"  - {target}")
+                expected = main_target_counts[target]
+                found = target_counts[target]
+                print(f"  - {target} (expected {expected}, found {found})")
             failed = True
 
         # 3. Lesson ordering check

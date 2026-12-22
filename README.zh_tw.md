@@ -35,7 +35,7 @@ print("Ultimate Python 學習大綱")
 終端機（Terminal），IDE（如 [PyCharm](https://www.jetbrains.com/pycharm/)）或者透過 GitHub Codespaces 在瀏覽器中運行。範例中的註解都經過精心編寫，引導讀者逐步了解程
 式流程。在不刪除主例程（main)並在修改後[成功運行](runner.py)大前題下，我鼓勵讀者修改源代碼作練習。
 
-🏆 **為想重溫Python核心概念的程式員提供指南。** 本存儲庫主要借助內置庫（builtin libraries）作重溫工具，
+🏆 **為想重溫Python核心概念的程式員提供指南。** 本存儲庫主要借助[內置庫（builtin libraries）](https://docs.python.org/3/library/)作重溫工具，
 故不需額外安裝開源庫（如`sqlalchemy`，`requests`，`pandas`）。但是，如果您的目標是成為一個真正的Python
 達人（[Pythonista](https://www.urbandictionary.com/define.php?term=pythonista))，那麼我會鼓勵您閱讀這些源代碼，而激發靈感。
 
