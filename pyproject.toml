@@ -20,7 +20,6 @@ line-length = 160
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP", "B", "C4", "RUF"]
 ignore = [
-    # Intentional in educational examples
     "B009",    # getattr with constant — used to demonstrate dynamic attribute access
     "B010",    # setattr with constant — used to demonstrate namedtuple immutability
     "B024",    # abstract base class without abstract methods — intentional in meta_class
