@@ -1,19 +1,19 @@
-# Ultimativer Python-Lernführer
+# Ultimativer Python-Lernleitfaden
 
 [![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/huangsam/ultimate-python/ci.yml)](https://github.com/huangsam/ultimate-python/actions)
 [![Code Coverage](https://img.shields.io/codecov/c/github/huangsam/ultimate-python)](https://codecov.io/gh/huangsam/ultimate-python)
 [![License](https://img.shields.io/github/license/huangsam/ultimate-python)](https://github.com/huangsam/ultimate-python/blob/main/LICENSE)
 [![r/Python](https://img.shields.io/badge/reddit-original_post-red)](https://www.reddit.com/r/Python/comments/inllmf/ultimate_python_study_guide/)
 
-Der ultimative Python-Lernführer für Einsteiger und Profis gleichermaßen. 🐍 🐍 🐍
+Der ultimative Python-Lernleitfaden für Einsteiger und Profis gleichermaßen. 🐍 🐍 🐍
 
 ```python
-print("Ultimativer Python-Lernführer")
+print("Ultimativer Python-Lernleitfaden")
 ```
 
 [English](README.md) |
 [한국어](README.ko.md) |
-[繁体中文](README.zh_tw.md) |
+[繁體中文](README.zh_tw.md) |
 [Español](README.es.md) |
 [Deutsch](README.de.md) |
 [Français](README.fr.md) |
@@ -24,50 +24,28 @@ print("Ultimativer Python-Lernführer")
 
 ## Motivation
 
-Ich habe dieses GitHub-Repository erstellt, um meine Erkenntnisse über [core Python](https://www.python.org/)
-in den letzten 10 Jahren als Hochschulabsolvent, Angestellter in
-großen Unternehmen und als Open-Source-Mitarbeiter von Repositories wie
-[Celery](https://github.com/celery/celery) und
-[Full Stack Python](https://github.com/mattmakai/fullstackpython.com) weiterzugeben.
-Ich freue mich darauf, dass noch mehr Menschen Python lernen und damit ihren Leidenschaften nachgehen. 🎓
+Ich habe dieses GitHub-Repository erstellt, um weiterzugeben, was ich in den letzten über 10 Jahren über [Core Python](https://www.python.org/) gelernt habe – als Hochschulabsolvent, als Angestellter in großen Unternehmen und als Open-Source-Mitwirkender an Repositories wie [Celery](https://github.com/celery/celery) und [Full Stack Python](https://github.com/mattmakai/fullstackpython.com). Ich freue mich darauf, dass noch mehr Menschen Python lernen und damit ihre eigenen Projekte verwirklichen. 🎓
 
 ## Ziele
 
 Dies sind die Hauptziele bei der Erstellung dieses Leitfadens:
 
-🏆 **Als Ressource fungieren** für Python-Neulinge, die es vorziehen, praktisch zu lernen.
-Dieses Repository enthält eine Sammlung von eigenständigen Modulen, die in einer IDE
- wie [PyCharm](https://www.jetbrains.com/pycharm/) oder im Browser via GitHub Codespaces
- ausgeführt werden können. Ein Terminal funktioniert
- ebenfalls gut für die Beispiele. Die meisten Zeilen enthalten sorgfälltig formulierte Kommentare, die den Leser
- Schritt für Schritt durch die Abläufe führen. Benutzer werden ermutigt, den Quellcode zu ändern,
- sofern die `main`-Routinen nicht entfernt werden und die Programme nach Änderungen weiterhin erfolgreich
- ausgeführt werden (siehe [runner.py](runner.py)).
+🏆 **Als Ressource für Python-Einsteiger dienen**, die lieber praktisch lernen. Dieses Repository enthält eine Sammlung eigenständiger Module, die in einer IDE wie [PyCharm](https://www.jetbrains.com/pycharm/) oder im Browser über GitHub Codespaces ausgeführt werden können. Selbst ein ganz normales Terminal reicht für die Beispiele aus. Die meisten Zeilen enthalten sorgfältig formulierte Kommentare, die Sie Schritt für Schritt durch die Abläufe führen. Sie sind herzlich eingeladen, den Quellcode überall anzupassen, sofern die `main`-Routinen nicht entfernt werden und die Programme nach jeder Änderung weiterhin [erfolgreich ausgeführt](runner.py) werden.
 
-🏆 **Als reiner Leitfaden dienen** für diejenigen, die die wichtigsten Python-Konzepte wiederholen möchten.
-Wo nur [builtin libraries](https://docs.python.org/3/library/) genutzt werden, so dass
-diese Konzepte ohne den Overhead der bereichsspezifischen Konzepte vermittelt werden können. Als
-beliebte Open-Source-Bibliotheken und -Frameworks (d.h. `sqlalchemy`, `requests`,
-`pandas`) nicht installiert sind. Das Lesen des Quellcodes dieser Frameworks ist jedoch
-inspirierend und wird dringend empfohlen, wenn Sie ein echter Profi werden wollen.
-[Pythonista](https://www.urbandictionary.com/define.php?term=pythonista).
+🏆 **Als reiner Leitfaden für alle dienen**, die die wichtigsten Python-Konzepte wiederholen möchten. Dabei werden ausschließlich [Standardbibliotheken](https://docs.python.org/3/library/) genutzt, sodass diese Konzepte ohne den Overhead domänenspezifischer Konzepte vermittelt werden können. Daher sind beliebte Open-Source-Bibliotheken und -Frameworks (z. B. `sqlalchemy`, `requests`, `pandas`) nicht installiert. Das Lesen des Quellcodes dieser Frameworks ist jedoch inspirierend und wird dringend empfohlen, wenn Sie ein echter [Pythonista](https://www.urbandictionary.com/define.php?term=pythonista) werden möchten.
 
 ## Erste Schritte
 
 [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/huangsam/ultimate-python)
 
-Klicken Sie auf das obige Abzeichen, um eine Arbeitsumgebung im Browser zu starten, ohne
-ohne dass Sie Git und Python auf Ihrem lokalen Rechner installiert haben müssen. Wenn diese Voraussetzungen
-bereits erfüllt sind, können Sie das Repository direkt klonen.
+Klicken Sie auf das obige Badge, um eine Arbeitsumgebung im Browser zu starten, ohne dass Sie Git und Python auf Ihrem lokalen Rechner installiert haben müssen. Wenn diese Voraussetzungen bereits erfüllt sind, können Sie das Repository direkt klonen.
 
-Sobald das Repository zugänglich ist, können Sie mit den eigenständigen
-Modulen lernen. Um den größtmöglichen Nutzen aus jedem Modul zu ziehen, lesen Sie den Modulcode und führen Sie ihn aus.
-Es gibt zwei Möglichkeiten, die Module auszuführen:
+Sobald Sie Zugriff auf das Repository haben, können Sie mit den eigenständigen Modulen lernen. Um den größtmöglichen Nutzen aus jedem Modul zu ziehen, lesen Sie den Code des Moduls und führen Sie ihn aus. Es gibt zwei Möglichkeiten, die Module auszuführen:
 
 1. Führen Sie ein einzelnes Modul aus: `python ultimatepython/fundamentals/variable.py`
 2. Führen Sie alle Module aus: `python runner.py`
 
-## Inhaltsübersicht
+## Inhaltsverzeichnis
 
 📚 = Externe Ressource,
 🍰 = Thema für Anfänger,
@@ -115,8 +93,8 @@ Es gibt zwei Möglichkeiten, die Module auszuführen:
     - Regular expression: [search | findall | match | fullmatch](ultimatepython/stdlib/regex.py) ( 🤯 )
     - Data format: [json | xml | csv](ultimatepython/stdlib/data_format.py) ( 🤯 )
     - Datetime: [datetime | timezone](ultimatepython/stdlib/date_time.py) ( 🤯 )
-    - Iterator-Tools: [Iterator-Tools](ultimatepython/stdlib/itertools.py) ( 🤯 )
-6. **Fortgeschrittene**
+    - Itertools: [itertools](ultimatepython/stdlib/itertools.py) ( 🤯 )
+6. **Fortgeschrittene Themen**
     - Decorator: [Decorator definition | wraps](ultimatepython/advanced/decorator.py) ( 🤯 )
     - Context manager: [Context managers](ultimatepython/advanced/context_manager.py) ( 🤯 )
     - Metaclass: [Metaclass definition](ultimatepython/advanced/meta_class.py) ( 🤯 )
@@ -131,10 +109,10 @@ Es gibt zwei Möglichkeiten, die Module auszuführen:
     - Process: [ProcessPoolExecutor](ultimatepython/concurrency/process.py) ( 🤯 )
     - Asyncio: [async | await](ultimatepython/concurrency/async.py) ( 🤯 )
     - Subinterpreters: [concurrent.interpreters](ultimatepython/concurrency/subinterpreters.py) ( 🤯 )
-8. **Softwaretechnik**
+8. **Softwareentwicklung**
     - Mocking: [MagicMock | PropertyMock | patch](ultimatepython/engineering/mocking.py) ( 🤯 )
     - Benchmark: [cProfile | pstats](ultimatepython/engineering/benchmark.py) ( 🤯 )
-    - Speicherprofilierung: [tracemalloc | take_snapshot](ultimatepython/engineering/memory_profile.py) ( 🤯 )
+    - Memory profile: [tracemalloc | take_snapshot](ultimatepython/engineering/memory_profile.py) ( 🤯 )
     - Logger: [logging | getLogger | Handler](ultimatepython/engineering/logger.py) ( 🤯 )
     - Bitwise: [Bitwise operators](ultimatepython/engineering/bitwise.py) ( 🍰 ), [One's/Two's Complement](https://www.geeksforgeeks.org/difference-between-1s-complement-representation-and-2s-complement-representation-technique/) ( 📚 )
     - Time complexity: [cPython operations](https://wiki.python.org/moin/TimeComplexity) ( 📚, 🤯 )
@@ -142,14 +120,14 @@ Es gibt zwei Möglichkeiten, die Module auszuführen:
 ## Zusätzliche Ressourcen
 
 👔 = Interview-Ressource,
-🧪 = Code-Beispiele,
+🧪 = Codebeispiele,
 🧠 = Projektideen
 
-### GitHub repositories
+### GitHub-Repositories
 
-Lernen Sie weiter, indem Sie von anderen Quellen lesen.
+Lernen Sie weiter, indem Sie weitere empfehlenswerte Quellen nutzen.
 
-#### Kern-Python & Muster
+#### Core Python & Entwurfsmuster
 
 - [TheAlgorithms/Python](https://github.com/TheAlgorithms/Python) ( 👔, 🧪 )
 - [faif/python-patterns](https://github.com/faif/python-patterns) ( 👔, 🧪 )

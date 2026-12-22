@@ -13,7 +13,7 @@ print("Ultimate Python 學習大綱")
 
 [English](README.md) |
 [한국어](README.ko.md) |
-[繁体中文](README.zh_tw.md) |
+[繁體中文](README.zh_tw.md) |
 [Español](README.es.md) |
 [Deutsch](README.de.md) |
 [Français](README.fr.md) |
@@ -24,32 +24,26 @@ print("Ultimate Python 學習大綱")
 
 ## 動力
 
-我為了分享過去十年作為一個學生，大公司員工，以及開源（例如 [Celery](https://github.com/celery/celery) 和 [Full Stack Python](https://github.com/mattmakai/fullstackpython.com)）貢獻者所習得的[核心 Python](https://www.python.org/)知識而創
-建了這個代碼倉庫。我期待更多人能抱持熱忱並開始一段與Python的美好旅程。🎓
+我為了分享過去十多年來身為大學畢業生、大型企業員工，以及開源專案（例如 [Celery](https://github.com/celery/celery) 和 [Full Stack Python](https://github.com/mattmakai/fullstackpython.com)）貢獻者所習得的[核心 Python](https://www.python.org/) 知識而建立了這個儲存庫。我期待更多人能學習 Python，並透過它追求自己的熱情。🎓
 
 ## 目標
 
 這是創建本指南的主要目標：
 
-🏆 **為喜歡動手學習的Python新手提供資源。** 本存儲庫集合了不同題目的獨立模組範例，而每個模組可以獨立在普通
-終端機（Terminal），IDE（如 [PyCharm](https://www.jetbrains.com/pycharm/)）或者透過 GitHub Codespaces 在瀏覽器中運行。範例中的註解都經過精心編寫，引導讀者逐步了解程
-式流程。在不刪除主例程（main)並在修改後[成功運行](runner.py)大前題下，我鼓勵讀者修改源代碼作練習。
+🏆 **為喜歡動手學習的 Python 新手提供資源。** 本儲存庫集合了多個獨立模組範例，可在 [PyCharm](https://www.jetbrains.com/pycharm/) 等 IDE 或透過 GitHub Codespaces 在瀏覽器中執行，就連一般的終端機也能輕鬆執行這些範例。大部分的程式碼都有精心編寫的註解，引導讀者一步步了解程式運作流程。只要不刪除 `main` 函式，且在修改後能[成功執行](runner.py)，都鼓勵大家自由修改原始碼進行練習。
 
-🏆 **為想重溫Python核心概念的程式員提供指南。** 本存儲庫主要借助[內置庫（builtin libraries）](https://docs.python.org/3/library/)作重溫工具，
-故不需額外安裝開源庫（如`sqlalchemy`，`requests`，`pandas`）。但是，如果您的目標是成為一個真正的Python
-達人（[Pythonista](https://www.urbandictionary.com/define.php?term=pythonista))，那麼我會鼓勵您閱讀這些源代碼，而激發靈感。
+🏆 **為想重溫 Python 核心概念的開發者提供純粹的指南。** 本儲存庫僅使用[內建函式庫](https://docs.python.org/3/library/)，以避免額外領域概念帶來的負擔，因此不會安裝常見的開源函式庫與框架（例如 `sqlalchemy`、`requests`、`pandas`）。不過，如果你的目標是成為真正的 [Pythonista](https://www.urbandictionary.com/define.php?term=pythonista)，非常鼓勵閱讀這些框架的原始碼，從中獲得靈感。
 
 ## 學習之旅
 
 [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/huangsam/ultimate-python)
 
-單擊上面的徽章就可在瀏覽器中啟動工作環境，而無需在電腦上額外安裝Git和Python。當你完成啟動，請複製這存儲庫。
-當你可以開啟你所複製存儲庫後，您就準備好Python學習之旅!善用每個模組，請細讀註解並嘗試運行模組代碼。
+點擊上方的徽章，即可在瀏覽器中啟動開發環境，無需在本地電腦安裝 Git 和 Python。如果本地環境已經滿足這些需求，也可以直接 clone 這個儲存庫。
 
-有兩種運行模組的方式：
+當你能開啟儲存庫後，就準備好開始使用獨立模組學習了！為了充分發揮每個模組的價值，請細讀程式碼並實際執行。執行模組有兩種方式：
 
-1. 運行單一模組：`python ultimatepython/fundamentals/variable.py`
-2. 運行所有模組：`python runner.py`
+1. 執行單一模組：`python ultimatepython/fundamentals/variable.py`
+2. 執行所有模組：`python runner.py`
 
 ## 目錄
 
@@ -59,23 +53,23 @@ print("Ultimate Python 學習大綱")
 
 1. **關於 Python**
     - 概述：[什麼是 Python](https://github.com/trekhleb/learn-python/blob/master/src/getting_started/what_is_python.md) ( 📚, 🍰 )
-    - 設計理念：[Python之格言](https://www.python.org/dev/peps/pep-0020/) ( 📚 )
-    - 樣式指南：[Python代碼樣式指南](https://www.python.org/dev/peps/pep-0008/) ( 📚, 🤯 )
-    - 數據模型：[數據模型](https://docs.python.org/3/reference/datamodel.html) ( 📚, 🤯 )
-    - 標準庫：[Python標準庫](https://docs.python.org/3/library/) ( 📚, 🤯 )
-    - 內置函式：[內置函式](https://docs.python.org/3/library/functions.html) ( 📚 )
+    - 設計理念：[Python 之禪](https://www.python.org/dev/peps/pep-0020/) ( 📚 )
+    - 風格指南：[Python 程式碼風格指南](https://www.python.org/dev/peps/pep-0008/) ( 📚, 🤯 )
+    - 資料模型：[資料模型](https://docs.python.org/3/reference/datamodel.html) ( 📚, 🤯 )
+    - 標準函式庫：[Python 標準函式庫](https://docs.python.org/3/library/) ( 📚, 🤯 )
+    - 內建函式：[內建函式](https://docs.python.org/3/library/functions.html) ( 📚 )
 2. **基礎知識**
-    - 變數：[內置值](ultimatepython/fundamentals/variable.py) ( 🍰 )
+    - 變數：[內建字面值](ultimatepython/fundamentals/variable.py) ( 🍰 )
     - 運算式：[數值運算](ultimatepython/fundamentals/expression.py) ( 🍰 )
     - 字串：[字串操作](ultimatepython/fundamentals/string.py) ( 🍰 )
-    - 列表：[列表操作](ultimatepython/fundamentals/list.py) ( 🍰 )
+    - 串列：[串列操作](ultimatepython/fundamentals/list.py) ( 🍰 )
     - 元組：[元組操作](ultimatepython/fundamentals/tuple.py)
     - 集合：[集合操作](ultimatepython/fundamentals/set.py)
     - 字典：[字典操作](ultimatepython/fundamentals/dict.py) ( 🍰 )
     - 條件運算式：[if | if-else | if-elif-else](ultimatepython/fundamentals/conditional.py) ( 🍰 )
-    - 迴圈：[for迴圈 | while迴圈](ultimatepython/fundamentals/loop.py) ( 🍰 )
+    - 迴圈：[for 迴圈 | while 迴圈](ultimatepython/fundamentals/loop.py) ( 🍰 )
     - 定義函式：[def | lambda](ultimatepython/fundamentals/function.py) ( 🍰 )
-    - 綜合：[list | tuple | set | dict](ultimatepython/fundamentals/comprehension.py)
+    - 生成式：[list | tuple | set | dict](ultimatepython/fundamentals/comprehension.py)
 3. **物件導向程式設計**
     - 基本類別：[基本定義](ultimatepython/oop/basic_class.py) ( 🍰 )
     - 資料類別：[dataclass](ultimatepython/oop/dataclass.py) ( 🍰 )
@@ -84,54 +78,54 @@ print("Ultimate Python 學習大綱")
     - 屬性：[property | setter | deleter](ultimatepython/oop/property.py) ( 🍰 )
     - 列舉：[Enum | auto | Flag](ultimatepython/oop/enum.py) ( 🍰 )
     - 抽象類別：[抽象定義](ultimatepython/oop/abstract_class.py)
-    - 異常類別：[異常定義](ultimatepython/oop/exception_class.py)
-    - 迭代類別：[迭代器定義](ultimatepython/oop/iterator_class.py) ( 🤯 )
-    - Mixin：[Mixin定義](ultimatepython/oop/mixin.py) ( 🤯 )
+    - 例外類別：[例外定義](ultimatepython/oop/exception_class.py)
+    - 迭代類別：[迭代器定義 | yield](ultimatepython/oop/iterator_class.py) ( 🤯 )
+    - Mixin：[Mixin 定義](ultimatepython/oop/mixin.py) ( 🤯 )
     - 方法解析順序：[mro](ultimatepython/oop/mro.py) ( 🤯 )
 4. **資料結構**
-    - 雙端隊列：[deque](ultimatepython/data_structures/deque.py) ( 🤯 )
-    - Namedtuple: [namedtuple](ultimatepython/data_structures/namedtuple.py) ( 🤯 )
-    - OrderedDict: [OrderedDict](ultimatepython/data_structures/ordereddict.py) ( 🤯 )
-    - Defaultdict: [defaultdict](ultimatepython/data_structures/defaultdict.py) ( 🤯 )
-    - 堆積: [heap queue](ultimatepython/data_structures/heap.py) ( 🤯 )
+    - 雙端佇列：[deque](ultimatepython/data_structures/deque.py) ( 🤯 )
+    - Namedtuple：[namedtuple](ultimatepython/data_structures/namedtuple.py) ( 🤯 )
+    - OrderedDict：[OrderedDict](ultimatepython/data_structures/ordereddict.py) ( 🤯 )
+    - Defaultdict：[defaultdict](ultimatepython/data_structures/defaultdict.py) ( 🤯 )
+    - 堆積：[heap queue](ultimatepython/data_structures/heap.py) ( 🤯 )
 5. **標準函式庫**
-    - 文件處理: [File Handling](ultimatepython/stdlib/file_handling.py) ( 🤯 )
+    - 檔案處理：[檔案處理](ultimatepython/stdlib/file_handling.py) ( 🤯 )
     - 正規表示式：[search | findall | match | fullmatch](ultimatepython/stdlib/regex.py) ( 🤯 )
-    - 數據格式：[json | xml | csv](ultimatepython/stdlib/data_format.py) ( 🤯 )
-    - 日期時間: [datetime | timezone](ultimatepython/stdlib/date_time.py) ( 🤯 )
+    - 資料格式：[json | xml | csv](ultimatepython/stdlib/data_format.py) ( 🤯 )
+    - 日期時間：[datetime | timezone](ultimatepython/stdlib/date_time.py) ( 🤯 )
     - 迭代器工具：[迭代器工具](ultimatepython/stdlib/itertools.py) ( 🤯 )
 6. **進階技巧**
-    - 裝飾器：[Decorator definition | wraps](ultimatepython/advanced/decorator.py) ( 🤯 )
-    - 資源管理器：[Context managers](ultimatepython/advanced/context_manager.py) ( 🤯 )
-    - 元類：[Metaclass定義](ultimatepython/advanced/meta_class.py) ( 🤯 )
-    - 弱引用：[weakref](ultimatepython/advanced/weak_ref.py) ( 🤯 )
-    - 海象運算子：[賦值表達式 :=](ultimatepython/advanced/walrus_operator.py) ( 🤯 )
-    - 參數強制：[僅位置 / | 僅關鍵字 *](ultimatepython/advanced/arg_enforcement.py) ( 🤯 )
-    - 字典聯合：[字典合併 | 和 |=](ultimatepython/advanced/dict_union.py) ( 🤯 )
+    - 裝飾器：[裝飾器定義 | wraps](ultimatepython/advanced/decorator.py) ( 🤯 )
+    - 上下文管理器：[上下文管理器](ultimatepython/advanced/context_manager.py) ( 🤯 )
+    - 中繼類別：[Metaclass 定義](ultimatepython/advanced/meta_class.py) ( 🤯 )
+    - 弱參考：[weakref](ultimatepython/advanced/weak_ref.py) ( 🤯 )
+    - 海象運算子：[賦值運算式 :=](ultimatepython/advanced/walrus_operator.py) ( 🤯 )
+    - 參數限制：[僅限位置 / | 僅限關鍵字 *](ultimatepython/advanced/arg_enforcement.py) ( 🤯 )
+    - 字典聯集：[字典合併 | 與 |=](ultimatepython/advanced/dict_union.py) ( 🤯 )
     - 模式匹配：[match | case](ultimatepython/advanced/pattern_matching.py) ( 🤯 )
     - 模板字串：[模板字串 | t"..."](ultimatepython/advanced/template_strings.py) ( 🤯 )
 7. **併發**
     - 執行緒：[ThreadPoolExecutor](ultimatepython/concurrency/thread.py) ( 🤯 )
     - 行程：[ProcessPoolExecutor](ultimatepython/concurrency/process.py) ( 🤯 )
-    - 異步：[async | await](ultimatepython/concurrency/async.py) ( 🤯 )
-    - 子解釋器：[concurrent.interpreters](ultimatepython/concurrency/subinterpreters.py) ( 🤯 )
+    - 非同步：[async | await](ultimatepython/concurrency/async.py) ( 🤯 )
+    - 子直譯器：[concurrent.interpreters](ultimatepython/concurrency/subinterpreters.py) ( 🤯 )
 8. **工程實踐**
     - 模擬：[MagicMock | PropertyMock | patch](ultimatepython/engineering/mocking.py) ( 🤯 )
-    - 基準：[cProfile | pstats](ultimatepython/engineering/benchmark.py) ( 🤯 )
+    - 效能基準測試：[cProfile | pstats](ultimatepython/engineering/benchmark.py) ( 🤯 )
     - 記憶體分析：[tracemalloc | take_snapshot](ultimatepython/engineering/memory_profile.py) ( 🤯 )
     - 日誌記錄：[logging | getLogger | Handler](ultimatepython/engineering/logger.py) ( 🤯 )
-    - 按位: [中的位元運算符](ultimatepython/engineering/bitwise.py) ( 🍰 ), [一個的補語/補碼](https://www.geeksforgeeks.org/difference-between-1s-complement-representation-and-2s-complement-representation-technique/) ( 📚 )
-    - 時間複雜度：[cPython操作](https://wiki.python.org/moin/TimeComplexity) ( 📚, 🤯 )
+    - 位元運算：[位元運算子](ultimatepython/engineering/bitwise.py) ( 🍰 ), [一補數／二補數](https://www.geeksforgeeks.org/difference-between-1s-complement-representation-and-2s-complement-representation-technique/) ( 📚 )
+    - 時間複雜度：[CPython 操作](https://wiki.python.org/moin/TimeComplexity) ( 📚, 🤯 )
 
 ## 額外資源
 
 👔 = 面試資源，
-🧪 = 代碼範例，
-🧠 = 項目構想
+🧪 = 程式碼範例，
+🧠 = 專案構想
 
-### GitHub儲存庫
+### GitHub 儲存庫
 
-通過閱讀其他備受尊重的資源來繼續學習。
+透過閱讀其他備受推崇的資源繼續學習。
 
 #### 核心 Python 與模式
 
@@ -157,7 +151,7 @@ print("Ultimate Python 學習大綱")
 
 ### 互動練習
 
-繼續練習才能使您的編碼技能不會生疏。
+持續練習，程式能力才不會生疏。
 
 #### 面試準備
 
