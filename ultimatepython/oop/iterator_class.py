@@ -34,7 +34,7 @@ class Employee:
     https://en.wikipedia.org/wiki/Design_Patterns
     """
 
-    def __init__(self, name: str, title: str, direct_reports: list["Employee"]) -> None:
+    def __init__(self, name: str, title: str, direct_reports: list[Employee]) -> None:
         self.name = name
         self.title = title
         self.direct_reports = direct_reports
@@ -72,7 +72,7 @@ class EmployeeIterator:
         self.employees_to_visit = [employee]
         self.employees_visited: set[str] = set()
 
-    def __iter__(self) -> "EmployeeIterator":
+    def __iter__(self) -> EmployeeIterator:
         """Iterator is self by convention."""
         return self
 
@@ -96,7 +96,7 @@ class EmployeeIterator:
         return employee
 
 
-def employee_generator(top_employee: Employee) -> Generator[Employee, None, None]:
+def employee_generator(top_employee: Employee) -> Generator[Employee]:
     """Employee generator.
 
     It is essentially the same logic as above except constructed as a

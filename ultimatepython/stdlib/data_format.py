@@ -66,7 +66,7 @@ class Note:
     body: str
 
     @classmethod
-    def from_data(cls, data: dict[str, str]) -> "Note":
+    def from_data(cls, data: dict[str, str]) -> Note:
         """Create note from dictionary data."""
         return cls(**data)
 

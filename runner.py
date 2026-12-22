@@ -40,7 +40,7 @@ def main() -> None:
 
         try:
             mod = import_module(item.name)
-        except (ImportError, SyntaxError):
+        except ImportError, SyntaxError:
             print(f"{_RUNNER_PROGRESS} Load {item.name}", end="")
             print(style_text(" [FAIL]", _STYLE_FAILURE))
             for line in traceback.format_exc().splitlines():

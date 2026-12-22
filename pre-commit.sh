@@ -14,49 +14,16 @@ if [[ "${1:-}" == "install" ]]; then
 	exit 0
 fi
 
-# 1. Find the project root
-PROJECT_ROOT="$(git rev-parse --show-toplevel)"
-
-# 2. Define standard virtual environment names
-VENV_NAMES=("venv" ".venv")
-
-# 3. Locate the virtual environment directory
-VENV_DIR=""
-for name in "${VENV_NAMES[@]}"; do
-    CANDIDATE="$PROJECT_ROOT/$name"
-    if [ -d "$CANDIDATE" ]; then
-        VENV_DIR="$CANDIDATE"
-        break
-    fi
-done
-
-# 4. Check if a virtual environment was found
-if [ -z "$VENV_DIR" ]; then
-    echo "Error: Virtual environment not found. Please create one (e.g., 'python3 -m venv .venv') and run the hook again."
-    exit 1
-fi
-
-# 5. Define the full path to the Python interpreter within the found VENV
-PYTHON_EXEC="$VENV_DIR/bin/python"
-
-# 6. Check if the interpreter exists
-if [ ! -x "$PYTHON_EXEC" ]; then
-    echo "Error: Python executable not found at $PYTHON_EXEC"
-    exit 1
-fi
-
-# --- Use the specific Python executable for all commands ---
-
 # Lint and format checks (ruff handles both linting and import sorting)
-"$PYTHON_EXEC" -m ruff check
-"$PYTHON_EXEC" -m ruff format --check
+uv run --locked ruff check
+uv run --locked ruff format --check
 
 # Verify README translations consistency
-"$PYTHON_EXEC" check_readmes.py
+uv run --locked python check_readmes.py
 
 # Type check with ty
-"$VENV_DIR/bin/ty" check ultimatepython check_readmes.py runner.py
+uv run --locked ty check ultimatepython check_readmes.py runner.py
 
 # Coverage
-"$PYTHON_EXEC" -m coverage run runner.py
-"$PYTHON_EXEC" -m coverage report --fail-under=80
+uv run --locked coverage run runner.py
+uv run --locked coverage report --fail-under=80

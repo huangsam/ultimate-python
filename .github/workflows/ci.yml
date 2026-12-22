@@ -29,27 +29,25 @@ jobs:
         uses: actions/setup-python@v7
         with:
           python-version: '3.14'
-      - name: Install dependencies
-        run: |
-          python -m pip install --upgrade pip
-          pip install -r requirements.txt
+      - name: Set up uv
+        uses: astral-sh/setup-uv@v10.4.0
       - name: Lint and format with ruff
         run: |
-          ruff check
-          ruff format --check
+          uv run --locked ruff check
+          uv run --locked ruff format --check
       - name: Verify README consistency
         run: |
-          python check_readmes.py
+          uv run --locked python check_readmes.py
       - name: Type check with ty
         run: |
-          ty check ultimatepython
+          uv run --locked ty check ultimatepython
       - name: Run tests and report with coverage
         run: |
-          coverage run runner.py
-          coverage report
+          uv run --locked coverage run runner.py
+          uv run --locked coverage report
       - name: Generate coverage.xml artifact
         run: |
-          coverage xml -o ./coverage.xml
+          uv run --locked coverage xml -o ./coverage.xml
       - name: Upload coverage data to Codecov
         uses: codecov/codecov-action@v7
         with:

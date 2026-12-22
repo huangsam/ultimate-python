@@ -34,12 +34,12 @@ class ModelMeta(type):
     """
 
     # Model table registry
-    tables: dict[str, "ModelTable"] = {}
+    tables: dict[str, ModelTable] = {}
     model_name: str | None
-    model_fields: dict[str, "BaseField"]
-    model_table: "ModelTable" | None
+    model_fields: dict[str, BaseField]
+    model_table: ModelTable | None
 
-    def __new__(mcs, name: str, bases: tuple[type, ...], attrs: dict[str, Any]) -> "ModelMeta":
+    def __new__(mcs, name: str, bases: tuple[type, ...], attrs: dict[str, Any]) -> ModelMeta:
         """Factory for modifying the defined class at runtime.
 
         Here are the following steps that we take:
@@ -100,7 +100,7 @@ class ModelMeta(type):
 class ModelTable:
     """Model table."""
 
-    def __init__(self, table_name: str, table_fields: dict[str, "BaseField"]) -> None:
+    def __init__(self, table_name: str, table_fields: dict[str, BaseField]) -> None:
         self.table_name = table_name
         self.table_fields = table_fields
         self.primary_key = next(
@@ -142,7 +142,7 @@ class BaseField(ABC):
         self.nullable = nullable
         self.default = default
 
-    def bind(self, name: str) -> "BaseField":
+    def bind(self, name: str) -> BaseField:
         """Bind this field to its declared attribute name at runtime."""
         self.name = name
         return self

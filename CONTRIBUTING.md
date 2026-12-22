@@ -106,16 +106,16 @@ Before you push your branch, run these quick checks locally so CI gives you a st
 
 ```bash
 # 1. Linting & Formatting harmony ✨
-ruff check
-ruff format --check
-ty check ultimatepython
+uv run --locked ruff check
+uv run --locked ruff format --check
+uv run --locked ty check ultimatepython
 
 # 2. Test runner & coverage check (aim for 80-100%!) 📈
-coverage run runner.py
-coverage report
+uv run --locked coverage run runner.py
+uv run --locked coverage report
 
 # 3. Verify all 8 READMEs sing in perfect harmony 🌍
-python check_readmes.py
+uv run --locked python check_readmes.py
 
 # 4. Verify the web UI build 🚀
 cd ui && npm run build && cd ..

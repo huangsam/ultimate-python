@@ -19,7 +19,7 @@ _FILESYSTEM = {
 
 
 @contextmanager
-def file(filename: str) -> Generator[StringIO, None, None]:
+def file(filename: str) -> Generator[StringIO]:
     """File context manager.
 
     This is the function variant of the context manager. Context managers

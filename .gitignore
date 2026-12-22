@@ -18,7 +18,6 @@ build/
 htmlcov/
 venv/
 .venv/
-uv.lock
 
 # Developer assets
 brainstorm/
