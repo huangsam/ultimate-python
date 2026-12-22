@@ -5,7 +5,7 @@
 [![License](https://img.shields.io/github/license/huangsam/ultimate-python)](https://github.com/huangsam/ultimate-python/blob/main/LICENSE)
 [![r/Python](https://img.shields.io/badge/reddit-original_post-red)](https://www.reddit.com/r/Python/comments/inllmf/ultimate_python_study_guide/)
 
-Guia de estudo definitivo de Python para iniciantes e profissionais. 🐍 🐍 🐍
+Guia de estudos definitivo de Python para iniciantes e profissionais. 🐍 🐍 🐍
 
 ```python
 print("Ultimate Python - O seu guia de estudos de Python definitivo")
@@ -13,7 +13,7 @@ print("Ultimate Python - O seu guia de estudos de Python definitivo")
 
 [English](README.md) |
 [한국어](README.ko.md) |
-[繁体中文](README.zh_tw.md) |
+[繁體中文](README.zh_tw.md) |
 [Español](README.es.md) |
 [Deutsch](README.de.md) |
 [Français](README.fr.md) |
@@ -24,34 +24,34 @@ print("Ultimate Python - O seu guia de estudos de Python definitivo")
 
 ## Motivação
 
-Eu criei este repositório a fim de compartilhar o que eu aprendi sobre o [básico de Python](https://www.python.org/) nos últimos 10+ anos de uso como graduado universitário, um empregado em uma empresa de grande porte e um contribuidor de repositórios open-source como [Celery](https://github.com/celery/celery) e
+Criei este repositório no GitHub para compartilhar o que aprendi sobre o [núcleo do Python](https://www.python.org/) ao longo de mais de 10 anos de uso como graduado universitário, funcionário de grandes empresas e contribuidor de repositórios open-source como [Celery](https://github.com/celery/celery) e
 [Full Stack Python](https://github.com/mattmakai/fullstackpython.com).
-Eu estou ansiono para ver mais pessoas aprendendo Python e buscando suas paixões através disso. 🎓
+Estou ansioso para ver mais pessoas aprendendo Python e buscando suas paixões com ele. 🎓
 
 ## Objetivos
 
 Aqui estão os principais objetivos da criação deste guia:
 
 🏆 **Servir como um recurso** para iniciantes em Python que preferem aprender na prática.
-Este repositório possui uma coleção de módulos autônomos que podem ser executados em um IDE como [PyCharm](https://www.jetbrains.com/pycharm/) ou no navegador através do GitHub Codespaces. Até mesmo um terminal simples funcionará com os exemplos.
-A maioria das linhas possui comentários cuidadosamente elaborados que guiam o leitor passo a passo sobre o que os programas estão fazendo. Usuários são incentivados a modificar o código fonte em qualquer lugar, desde que as rotinas `main` não sejam excluídas e [sejam executadas com sucesso](runner.py) após cada alteração.
+Este repositório possui uma coleção de módulos independentes que podem ser executados em uma IDE como [PyCharm](https://www.jetbrains.com/pycharm/) ou no navegador através do GitHub Codespaces. Até mesmo um terminal simples funcionará com os exemplos.
+A maioria das linhas possui comentários cuidadosamente elaborados que guiam o leitor passo a passo sobre o que os programas estão fazendo. Os usuários são incentivados a modificar o código-fonte em qualquer parte, desde que as rotinas `main` não sejam excluídas e [sejam executadas com sucesso](runner.py) após cada alteração.
 
-🏆 **Servir como um guia prático** para aqueles que queiram revisitar os conceitos básicos de Python.
-Apenas [blibliotecas internas](https://docs.python.org/3/library/) são utilizadas para que esses conceitos possam ser transmitidos sem a sobrecarga de conceitos específicos de domínio.
-Dessa forma, bibliotecas e frameworks populares de código aberto (como por exemplo `sqlalchemy`, `requests`,
-`pandas`) não são instalados. No entanto, ler o código fonte desses estruturas é inspirador e altamente recomendado se o seu objetivo é se tornar um verdadeiro [Pythonista](https://www.urbandictionary.com/define.php?term=pythonista).
+🏆 **Servir como um guia puro** para quem quer revisitar os conceitos fundamentais de Python.
+Apenas [bibliotecas integradas](https://docs.python.org/3/library/) são utilizadas para que esses conceitos possam ser transmitidos sem a sobrecarga de conceitos específicos de domínio.
+Dessa forma, bibliotecas e frameworks populares de código aberto (como `sqlalchemy`, `requests`,
+`pandas`) não são instalados. No entanto, ler o código-fonte desses frameworks é inspirador e altamente recomendado se o seu objetivo é se tornar um verdadeiro [Pythonista](https://www.urbandictionary.com/define.php?term=pythonista).
 
 ## Começando
 
 [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/huangsam/ultimate-python)
 
-Clique no emblema acima para criar um ambiente de trabalho no navegador sem a necessidade de instalar Git e Python na sua máquina local. Se esses requisitos já forem atendidos (se você já tem isso instalado), sinta-se à vontade para clonar o repositório diretamente.
+Clique no badge acima para criar um ambiente de trabalho no navegador sem a necessidade de instalar Git e Python na sua máquina local. Se esses requisitos já forem atendidos, sinta-se à vontade para clonar o repositório diretamente.
 
-Uma vez que o repositório esteja acessível você está pronto para aprender com os módulos independentes. Para aproveitar ao máximo cada módulo, leia o código  do módulo e execute-o.
+Assim que o repositório estiver acessível, você está pronto para aprender com os módulos independentes. Para aproveitar ao máximo cada módulo, leia o código do módulo e execute-o.
 
 Existem duas maneiras de rodar os módulos:
 
-1. Execute um módulo único: `python ultimatepython/fundamentals/variable.py`
+1. Execute um único módulo: `python ultimatepython/fundamentals/variable.py`
 2. Execute todos os módulos: `python runner.py`
 
 ## Índice
@@ -90,7 +90,7 @@ Existem duas maneiras de rodar os módulos:
     - Classe de exceção: [Definição de Classe de exceção](ultimatepython/oop/exception_class.py)
     - Classe Iterator: [Definição de classe Iterator | yield](ultimatepython/oop/iterator_class.py) ( 🤯 )
     - Mixin: [Definição de mixin](ultimatepython/oop/mixin.py) ( 🤯 )
-    - Ordem de resolução do método: [mro](ultimatepython/oop/mro.py) ( 🤯 )
+    - Ordem de resolução de métodos: [mro](ultimatepython/oop/mro.py) ( 🤯 )
 4. **Estruturas de dados**
     - Deque: [deque](ultimatepython/data_structures/deque.py) ( 🤯 )
     - Namedtuple: [namedtuple](ultimatepython/data_structures/namedtuple.py) ( 🤯 )
@@ -98,7 +98,7 @@ Existem duas maneiras de rodar os módulos:
     - Defaultdict: [defaultdict](ultimatepython/data_structures/defaultdict.py) ( 🤯 )
     - Heap: [heap queue](ultimatepython/data_structures/heap.py) ( 🤯 )
 5. **Biblioteca padrão**
-    - Manuseio de arquivos: [Manuseio de arquivos](ultimatepython/stdlib/file_handling.py) ( 🤯 )
+    - Manipulação de arquivos: [Manipulação de arquivos](ultimatepython/stdlib/file_handling.py) ( 🤯 )
     - Expressões regulares (regexp): [search | findall | match | fullmatch](ultimatepython/stdlib/regex.py) ( 🤯 )
     - Formato de dados: [json | xml | csv](ultimatepython/stdlib/data_format.py) ( 🤯 )
     - Datetime: [datetime | timezone](ultimatepython/stdlib/date_time.py) ( 🤯 )
@@ -109,7 +109,7 @@ Existem duas maneiras de rodar os módulos:
     - Metaclass: [Definição de metaclass](ultimatepython/advanced/meta_class.py) ( 🤯 )
     - Referência fraca: [weakref](ultimatepython/advanced/weak_ref.py) ( 🤯 )
     - Operador morsa: [Expressões de atribuição :=](ultimatepython/advanced/walrus_operator.py) ( 🤯 )
-    - Aplicação de argumentos: [Somente posicional / | Somente palavra-chave *](ultimatepython/advanced/arg_enforcement.py) ( 🤯 )
+    - Restrição de argumentos: [Somente posicional / | Somente por palavra-chave *](ultimatepython/advanced/arg_enforcement.py) ( 🤯 )
     - União de dicionários: [Fusão de dicionários | e |=](ultimatepython/advanced/dict_union.py) ( 🤯 )
     - Correspondência de padrões: [match | case](ultimatepython/advanced/pattern_matching.py) ( 🤯 )
     - Template strings: [Template strings | t"..."](ultimatepython/advanced/template_strings.py) ( 🤯 )
@@ -121,10 +121,10 @@ Existem duas maneiras de rodar os módulos:
 8. **Engenharia**
     - Mocking: [MagicMock | PropertyMock | patch](ultimatepython/engineering/mocking.py) ( 🤯 )
     - Benchmark: [cProfile | pstats](ultimatepython/engineering/benchmark.py) ( 🤯 )
-    - Perfil de memória: [tracemalloc | take_snapshot](ultimatepython/engineering/memory_profile.py) ( 🤯 )
+    - Perfilamento de memória: [tracemalloc | take_snapshot](ultimatepython/engineering/memory_profile.py) ( 🤯 )
     - Logger: [logging | getLogger | Handler](ultimatepython/engineering/logger.py) ( 🤯 )
-    - Bitwise: [Operadores bitwise](ultimatepython/engineering/bitwise.py) ( 🍰 ), [Complemento de Um/Dois](https://www.geeksforgeeks.org/difference-between-1s-complement-representation-and-2s-complement-representation-technique/) ( 📚 )
-    - Time complexity: [Operações de cPython](https://wiki.python.org/moin/TimeComplexity) ( 📚, 🤯 )
+    - Bitwise: [Operadores bitwise](ultimatepython/engineering/bitwise.py) ( 🍰 ), [Complemento de um/dois](https://www.geeksforgeeks.org/difference-between-1s-complement-representation-and-2s-complement-representation-technique/) ( 📚 )
+    - Complexidade de tempo: [Operações de CPython](https://wiki.python.org/moin/TimeComplexity) ( 📚, 🤯 )
 
 ## Recursos adicionais
 
@@ -132,9 +132,9 @@ Existem duas maneiras de rodar os módulos:
 🧪 = Exemplos de código,
 🧠 = Ideias para projetos
 
-### Repositórios GitHub
+### Repositórios no GitHub
 
-Continue aprendendo lendo outros recursos bem conceituados.
+Continue aprendendo com outros recursos bem conceituados.
 
 #### Python fundamental e padrões
 
@@ -151,7 +151,7 @@ Continue aprendendo lendo outros recursos bem conceituados.
 - [academic/awesome-datascience](https://github.com/academic/awesome-datascience)
 - [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning)
 
-#### Listas curadas e ideias de projetos
+#### Listas selecionadas e ideias de projetos
 
 - [MunGell/awesome-for-beginners](https://github.com/MunGell/awesome-for-beginners) ( 🧠 )
 - [vinta/awesome-python](https://github.com/vinta/awesome-python)
@@ -160,7 +160,7 @@ Continue aprendendo lendo outros recursos bem conceituados.
 
 ### Prática interativa
 
-Continue praticando para que suas habilidades de codificação não enferrujem.
+Continue praticando para que suas habilidades de programação não enferrujem.
 
 #### Preparação para entrevistas
 

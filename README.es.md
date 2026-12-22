@@ -13,7 +13,7 @@ print("Guía de estudio 'Python Definitivo'")
 
 [English](README.md) |
 [한국어](README.ko.md) |
-[繁体中文](README.zh_tw.md) |
+[繁體中文](README.zh_tw.md) |
 [Español](README.es.md) |
 [Deutsch](README.de.md) |
 [Français](README.fr.md) |
@@ -25,7 +25,7 @@ print("Guía de estudio 'Python Definitivo'")
 ## Motivación
 
 Creé este repositorio de GitHub para compartir lo que he aprendido sobre [Python](https://www.python.org/)
-durante más de 10 años usándolo como graduado de universidad, empleado en grandes empresas y como contribuidor
+durante más de 10 años usándolo como graduado universitario, empleado en grandes empresas y como contribuidor
 de código abierto en repositorios como [Celery](https://github.com/celery/celery) y
 [Full Stack Python](https://github.com/mattmakai/fullstackpython.com).
 Espero ver a más personas aprendiendo Python y persiguiendo su pasión a través de él. 🎓
@@ -43,9 +43,9 @@ Se anima a los usuarios a modificar el código fuente en cualquier parte siempre
 principales (`main`) no se eliminen y los programas se ejecuten con éxito tras cada cambio (ver [runner.py](runner.py)).
 
 🏆 **Servir como una guía pura** para aquellos que quieren reforzar los conceptos base de
-Python. Se utilizan sólo las [librerías integradas](https://docs.python.org/3/library/) para que
+Python. Se utilizan solo las [librerías integradas](https://docs.python.org/3/library/) para que
 estos conceptos puedan adquirirse sin el esfuerzo de aprender conocimientos de dominios específicos.
-Por ello no se han instalado librerías y entornos de código abierto populares (como `sqlalchemy`,
+Por ello no se han instalado librerías ni frameworks de código abierto populares (como `sqlalchemy`,
 `requests`, `pandas`). No obstante, leer el código fuente de estos frameworks es inspirador y altamente
 recomendado si tu objetivo es convertirte en un verdadero
 [Pythonista](https://www.urbandictionary.com/define.php?term=pythonista).
@@ -54,12 +54,12 @@ recomendado si tu objetivo es convertirte en un verdadero
 
 [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/huangsam/ultimate-python)
 
-Haz clic en la imagen de arriba para crear un ambiente de trabajo en el navegador sin necesidad
-de tener Git y Python instalados en tu ordenador local. Si estos requisitos ya se cumplen,
+Haz clic en la imagen de arriba para crear un entorno de trabajo en el navegador sin necesidad
+de tener Git y Python instalados en tu equipo local. Si estos requisitos ya se cumplen,
 puedes clonar el repositorio directamente.
 
-Una vez que el repositorio sea accesible, estás listo para aprender de los módulos independientes.
-Para aprender el máximo de cada módulo, lee el código del módulo y ejecútalo.
+Una vez que tengas acceso al repositorio, estás listo para aprender de los módulos independientes.
+Para aprovechar al máximo cada módulo, lee su código y ejecútalo.
 Hay dos maneras de ejecutar los módulos:
 
 1. Ejecuta un solo módulo: `python ultimatepython/fundamentals/variable.py`
@@ -68,13 +68,13 @@ Hay dos maneras de ejecutar los módulos:
 ## Contenido
 
 📚 = Recurso externo,
-🍰 = Tema principiante,
+🍰 = Tema para principiantes,
 🤯 = Tema avanzado
 
 1. **Sobre Python**
     - Resumen: [¿Qué es Python?](https://github.com/trekhleb/learn-python/blob/master/src/getting_started/what_is_python.md) ( 📚, 🍰 )
     - Filosofía de diseño: [El Zen de Python](https://www.python.org/dev/peps/pep-0020/) ( 📚 )
-    - Guía de estilos: [Guía de estilos para código de Python](https://www.python.org/dev/peps/pep-0008/) ( 📚, 🤯 )
+    - Guía de estilo: [Guía de estilo para código de Python](https://www.python.org/dev/peps/pep-0008/) ( 📚, 🤯 )
     - Modelo de datos: [Modelo de datos](https://docs.python.org/3/reference/datamodel.html) ( 📚, 🤯 )
     - Librería estándar: [La librería estándar de Python](https://docs.python.org/3/library/) ( 📚, 🤯 )
     - Funciones integradas: [Funciones integradas](https://docs.python.org/3/library/functions.html) ( 📚 )
@@ -91,17 +91,17 @@ Hay dos maneras de ejecutar los módulos:
     - Funciones: [def | lambda](ultimatepython/fundamentals/function.py) ( 🍰 )
     - Comprensión: [list | tuple | set | dict](ultimatepython/fundamentals/comprehension.py)
 3. **Programación orientada a objetos**
-    - Clase básica: [Definición de básica](ultimatepython/oop/basic_class.py) ( 🍰 )
+    - Clase básica: [Definición básica](ultimatepython/oop/basic_class.py) ( 🍰 )
     - Clase de datos: [dataclass](ultimatepython/oop/dataclass.py) ( 🍰 )
     - Herencia: [Herencia](ultimatepython/oop/inheritance.py) ( 🍰 )
     - Encapsulación: [Definición de encapsulación](ultimatepython/oop/encapsulation.py)
     - Propiedad: [property | setter | deleter](ultimatepython/oop/property.py) ( 🍰 )
     - Enumeración: [Enum | auto | Flag](ultimatepython/oop/enum.py) ( 🍰 )
-    - Clase abstracta: [Definición de abstracta](ultimatepython/oop/abstract_class.py)
+    - Clase abstracta: [Definición de clase abstracta](ultimatepython/oop/abstract_class.py)
     - Clase de excepción: [Definición de excepción](ultimatepython/oop/exception_class.py)
-    - Clase iteradora: [Definición de iteradora | yield](ultimatepython/oop/iterator_class.py) ( 🤯 )
+    - Clase iteradora: [Definición de clase iteradora | yield](ultimatepython/oop/iterator_class.py) ( 🤯 )
     - Mixin: [Definición de Mixin](ultimatepython/oop/mixin.py) ( 🤯 )
-    - Orden de resolución de método (MRO por sus siglas en inglés): [mro](ultimatepython/oop/mro.py) ( 🤯 )
+    - Orden de resolución de métodos (MRO por sus siglas en inglés): [mro](ultimatepython/oop/mro.py) ( 🤯 )
 4. **Estructuras de datos**
     - Deque: [deque](ultimatepython/data_structures/deque.py) ( 🤯 )
     - Namedtuple: [namedtuple](ultimatepython/data_structures/namedtuple.py) ( 🤯 )
@@ -120,7 +120,7 @@ Hay dos maneras de ejecutar los módulos:
     - Metaclase: [Definición de metaclase](ultimatepython/advanced/meta_class.py) ( 🤯 )
     - Referencias débiles: [weakref](ultimatepython/advanced/weak_ref.py) ( 🤯 )
     - Operador morsa: [Expresiones de asignación :=](ultimatepython/advanced/walrus_operator.py) ( 🤯 )
-    - Aplicación de argumentos: [Solo posicional / | Solo palabra clave *](ultimatepython/advanced/arg_enforcement.py) ( 🤯 )
+    - Restricción de argumentos: [Solo posicionales / | Solo por palabra clave *](ultimatepython/advanced/arg_enforcement.py) ( 🤯 )
     - Unión de diccionarios: [Fusión de diccionarios | y |=](ultimatepython/advanced/dict_union.py) ( 🤯 )
     - Coincidencia de patrones: [match | case](ultimatepython/advanced/pattern_matching.py) ( 🤯 )
     - Template strings: [Template strings | t"..."](ultimatepython/advanced/template_strings.py) ( 🤯 )
@@ -128,24 +128,24 @@ Hay dos maneras de ejecutar los módulos:
     - Hilos: [ThreadPoolExecutor](ultimatepython/concurrency/thread.py) ( 🤯 )
     - Procesos: [ProcessPoolExecutor](ultimatepython/concurrency/process.py) ( 🤯 )
     - Asyncio: [async | await](ultimatepython/concurrency/async.py) ( 🤯 )
-    - Subinterpretes: [concurrent.interpreters](ultimatepython/concurrency/subinterpreters.py) ( 🤯 )
+    - Subintérpretes: [concurrent.interpreters](ultimatepython/concurrency/subinterpreters.py) ( 🤯 )
 8. **Ingeniería**
     - Mocking: [MagicMock | PropertyMock | patch](ultimatepython/engineering/mocking.py) ( 🤯 )
-    - Referencia: [cProfile | pstats](ultimatepython/engineering/benchmark.py) ( 🤯 )
+    - Benchmark: [cProfile | pstats](ultimatepython/engineering/benchmark.py) ( 🤯 )
     - Perfil de memoria: [tracemalloc | take_snapshot](ultimatepython/engineering/memory_profile.py) ( 🤯 )
-    - Registrador: [logging | getLogger | Handler](ultimatepython/engineering/logger.py) ( 🤯 )
+    - Logger: [logging | getLogger | Handler](ultimatepython/engineering/logger.py) ( 🤯 )
     - Bit a bit: [Operadores bit a bit](ultimatepython/engineering/bitwise.py) ( 🍰 ), [Complemento a uno/dos](https://www.geeksforgeeks.org/difference-between-1s-complement-representation-and-2s-complement-representation-technique/) ( 📚 )
-    - Complejidad de tiempo: [Operaciones de cPython](https://wiki.python.org/moin/TimeComplexity) ( 📚, 🤯 )
+    - Complejidad temporal: [Operaciones de CPython](https://wiki.python.org/moin/TimeComplexity) ( 📚, 🤯 )
 
 ## Recursos adicionales
 
 👔 = Recurso de entrevista,
 🧪 = Ejemplos de código,
-🧠 = Ideas para proyecto
+🧠 = Ideas de proyectos
 
 ### Repositorios de GitHub
 
-Sigue aprendiendo leyendo otros buenos recursos.
+Sigue aprendiendo con otros recursos recomendados.
 
 #### Python fundamental y patrones
 
@@ -162,7 +162,7 @@ Sigue aprendiendo leyendo otros buenos recursos.
 - [academic/awesome-datascience](https://github.com/academic/awesome-datascience)
 - [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning)
 
-#### Listas curadas e ideas de proyectos
+#### Listas seleccionadas e ideas de proyectos
 
 - [MunGell/awesome-for-beginners](https://github.com/MunGell/awesome-for-beginners) ( 🧠 )
 - [vinta/awesome-python](https://github.com/vinta/awesome-python)
@@ -171,7 +171,7 @@ Sigue aprendiendo leyendo otros buenos recursos.
 
 ### Práctica interactiva
 
-Continua practicando para que no se oxiden tus habilidades de programación.
+Continúa practicando para que no se oxiden tus habilidades de programación.
 
 #### Preparación para entrevistas
 

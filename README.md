@@ -13,7 +13,7 @@ print("Ultimate Python study guide")
 
 [English](README.md) |
 [한국어](README.ko.md) |
-[繁体中文](README.zh_tw.md) |
+[繁體中文](README.zh_tw.md) |
 [Español](README.es.md) |
 [Deutsch](README.de.md) |
 [Français](README.fr.md) |

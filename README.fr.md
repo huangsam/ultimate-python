@@ -13,7 +13,7 @@ print("Guide d’étude Python ultime")
 
 [English](README.md) |
 [한국어](README.ko.md) |
-[繁体中文](README.zh_tw.md) |
+[繁體中文](README.zh_tw.md) |
 [Español](README.es.md) |
 [Deutsch](README.de.md) |
 [Français](README.fr.md) |
@@ -25,7 +25,7 @@ print("Guide d’étude Python ultime")
 ## Motivation
 
 J’ai créé ce dépôt GitHub pour partager ce que j’ai appris sur le [cœur de Python](https://www.python.org/)
-au cours de plus de 10 années d’utilisation: en tant que diplômé universitaire, employé
+au cours de plus de 10 années d’utilisation, en tant que diplômé universitaire, employé
 dans de grandes entreprises et contributeur open-source à des dépôts tels que
 [Celery](https://github.com/celery/celery) et
 [Full Stack Python](https://github.com/mattmakai/fullstackpython.com).
@@ -42,10 +42,10 @@ comme [PyCharm](https://www.jetbrains.com/pycharm/) ou dans le navigateur via Gi
 pour exécuter les exemples. La plupart des lignes contiennent des commentaires détaillés
 qui guident le lecteur pas à pas.
 Les utilisateurs sont encouragés à modifier le code source à leur guise tant que les
-routines `main` ne sont pas supprimées et que les programmes
+fonctions `main` ne sont pas supprimées et que les programmes
 [s’exécutent correctement](runner.py) après chaque modification.
 
-🏆 **Servir de guide pur** pour ceux qui souhaitent revoir les concepts fondamentaux de Python.
+🏆 **Servir de guide de référence** pour ceux qui souhaitent revoir les concepts fondamentaux de Python.
 Seules les [bibliothèques intégrées](https://docs.python.org/3/library/) sont utilisées afin de
 présenter les concepts sans dépendre de notions spécifiques à un domaine. Ainsi, les
 bibliothèques open-source populaires comme `sqlalchemy`, `requests` ou `pandas`
@@ -68,9 +68,9 @@ Pour tirer le meilleur parti de chaque module, lis le code et exécute-le.
 Deux méthodes sont possibles :
 
 1. Exécuter un seul module :
-  `python ultimatepython/fundamentals/variable.py`
+   `python ultimatepython/fundamentals/variable.py`
 2. Exécuter tous les modules :
-  `python runner.py`
+   `python runner.py`
 
 ## Table des matières
 
@@ -79,14 +79,13 @@ Deux méthodes sont possibles :
 🤯 = Sujet avancé
 
 1. **À propos de Python**
-    - Vue d’ensemble : [Qu’est-ce que Python](https://github.com/trekhleb/learn-python/blob/master/src/getting_started/what_is_python.md) ( 📚, 🍰 )
-    - Philosophie : [Le Zen de Python](https://www.python.org/dev/peps/pep-0020/) ( 📚 )
-    - Guide de style : [Guide de style du code Python](https://www.python.org/dev/peps/pep-0008/) ( 📚, 🤯 )
-    - Modèle de données : [Modèle de données](https://docs.python.org/3/reference/datamodel.html) ( 📚, 🤯 )
-    - Bibliothèque standard : [Bibliothèque standard Python](https://docs.python.org/3/library/) ( 📚, 🤯 )
-    - Fonctions intégrées : [Fonctions intégrées](https://docs.python.org/3/library/functions.html) ( 📚 )
-
-2. **Fondations**
+    - Vue d’ensemble : [Qu’est-ce que Python](https://github.com/trekhleb/learn-python/blob/master/src/getting_started/what_is_python.md) ( 📚, 🍰 )
+    - Philosophie : [Le Zen de Python](https://www.python.org/dev/peps/pep-0020/) ( 📚 )
+    - Guide de style : [Guide de style du code Python](https://www.python.org/dev/peps/pep-0008/) ( 📚, 🤯 )
+    - Modèle de données : [Modèle de données](https://docs.python.org/3/reference/datamodel.html) ( 📚, 🤯 )
+    - Bibliothèque standard : [Bibliothèque standard Python](https://docs.python.org/3/library/) ( 📚, 🤯 )
+    - Fonctions intégrées : [Fonctions intégrées](https://docs.python.org/3/library/functions.html) ( 📚 )
+2. **Fondamentaux**
     - Variable : [Littéraux intégrés](ultimatepython/fundamentals/variable.py) ( 🍰 )
     - Expression : [Opérations numériques](ultimatepython/fundamentals/expression.py) ( 🍰 )
     - Chaîne : [Opérations sur les chaînes](ultimatepython/fundamentals/string.py) ( 🍰 )
@@ -99,7 +98,7 @@ Deux méthodes sont possibles :
     - Fonction : [def | lambda](ultimatepython/fundamentals/function.py) ( 🍰 )
     - Compréhension : [list | tuple | set | dict](ultimatepython/fundamentals/comprehension.py)
 3. **Programmation orientée objet**
-    - Classe basique : [Définition basique](ultimatepython/oop/basic_class.py) ( 🍰 )
+    - Classe simple : [Définition de base](ultimatepython/oop/basic_class.py) ( 🍰 )
     - Classe de données : [dataclass](ultimatepython/oop/dataclass.py) ( 🍰 )
     - Héritage : [Héritage](ultimatepython/oop/inheritance.py) ( 🍰 )
     - Encapsulation : [Définition de l’encapsulation](ultimatepython/oop/encapsulation.py)
@@ -108,7 +107,7 @@ Deux méthodes sont possibles :
     - Classe abstraite : [Définition abstraite](ultimatepython/oop/abstract_class.py)
     - Classe d’exception : [Définition d’exception](ultimatepython/oop/exception_class.py)
     - Itérateur : [Définition d’itérateur | yield](ultimatepython/oop/iterator_class.py) ( 🤯 )
-    - Mixin : [Définition de Mixin](ultimatepython/oop/mixin.py) ( 🤯 )
+    - Mixin : [Définition de mixin](ultimatepython/oop/mixin.py) ( 🤯 )
     - Ordre de résolution des méthodes : [mro](ultimatepython/oop/mro.py) ( 🤯 )
 4. **Structures de données**
     - Deque : [deque](ultimatepython/data_structures/deque.py) ( 🤯 )
@@ -117,18 +116,18 @@ Deux méthodes sont possibles :
     - Defaultdict : [defaultdict](ultimatepython/data_structures/defaultdict.py) ( 🤯 )
     - Heap : [heap queue](ultimatepython/data_structures/heap.py) ( 🤯 )
 5. **Bibliothèque standard**
-    - Gestion de fichiers : [File Handling](ultimatepython/stdlib/file_handling.py) ( 🤯 )
+    - Gestion de fichiers : [Gestion de fichiers](ultimatepython/stdlib/file_handling.py) ( 🤯 )
     - Expressions régulières : [search | findall | match | fullmatch](ultimatepython/stdlib/regex.py) ( 🤯 )
     - Format de données : [json | xml | csv](ultimatepython/stdlib/data_format.py) ( 🤯 )
     - Date et heure : [datetime | timezone](ultimatepython/stdlib/date_time.py) ( 🤯 )
-    - Outils d'itérateurs : [Outils d'itérateurs](ultimatepython/stdlib/itertools.py) ( 🤯 )
+    - Outils d’itérateurs : [Outils d’itérateurs](ultimatepython/stdlib/itertools.py) ( 🤯 )
 6. **Avancé**
     - Décorateur : [Définition de décorateur | wraps](ultimatepython/advanced/decorator.py) ( 🤯 )
-    - Gestionnaire de contexte : [Context managers](ultimatepython/advanced/context_manager.py) ( 🤯 )
+    - Gestionnaire de contexte : [Gestionnaires de contexte](ultimatepython/advanced/context_manager.py) ( 🤯 )
     - Métaclasse : [Définition de métaclasse](ultimatepython/advanced/meta_class.py) ( 🤯 )
     - Référence faible : [weakref](ultimatepython/advanced/weak_ref.py) ( 🤯 )
-    - Opérateur morse : [Expressions d'affectation :=](ultimatepython/advanced/walrus_operator.py) ( 🤯 )
-    - Application d'arguments : [Positionnels uniquement / | Mots-clés uniquement *](ultimatepython/advanced/arg_enforcement.py) ( 🤯 )
+    - Opérateur morse : [Expressions d’affectation :=](ultimatepython/advanced/walrus_operator.py) ( 🤯 )
+    - Contrainte sur les arguments : [Positionnels uniquement / | Mots-clés uniquement *](ultimatepython/advanced/arg_enforcement.py) ( 🤯 )
     - Union de dictionnaires : [Fusion de dictionnaires | et |=](ultimatepython/advanced/dict_union.py) ( 🤯 )
     - Correspondance de motifs : [match | case](ultimatepython/advanced/pattern_matching.py) ( 🤯 )
     - Template strings : [Template strings | t"..."](ultimatepython/advanced/template_strings.py) ( 🤯 )
@@ -153,9 +152,9 @@ Deux méthodes sont possibles :
 
 ### Dépôts GitHub
 
-Continue d’apprendre grâce à ces ressources bien établies :
+Continue d’apprendre grâce à ces ressources bien établies.
 
-#### Python fondamental et modèles
+#### Python fondamental et patrons de conception
 
 - [TheAlgorithms/Python](https://github.com/TheAlgorithms/Python) ( 👔, 🧪 )
 - [faif/python-patterns](https://github.com/faif/python-patterns) ( 👔, 🧪 )
@@ -179,7 +178,7 @@ Continue d’apprendre grâce à ces ressources bien établies :
 
 ### Pratique interactive
 
-Continue à t’exercer pour ne pas perdre la main :
+Continue à t’exercer pour ne pas perdre la main.
 
 #### Préparation aux entretiens
 
