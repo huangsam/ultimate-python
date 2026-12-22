@@ -108,7 +108,7 @@ Before you push your branch, run these quick checks locally so CI gives you a st
 # 1. Linting & Formatting harmony ✨
 ruff check
 ruff format --check
-mypy ultimatepython
+ty check ultimatepython
 
 # 2. Test runner & coverage check (aim for 80-100%!) 📈
 coverage run runner.py

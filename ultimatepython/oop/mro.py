@@ -96,7 +96,7 @@ def main() -> None:
         # results in a `TypeError` because both classes do not have
         # matching MRO outputs. This means that they cannot be reconciled
         # as one class. Hence, `MissingPlayer` will not be created
-        type("MissingPlayer", (ConfusedPlayer, IndecisivePlayer), {})
+        type("MissingPlayer", (ConfusedPlayer, IndecisivePlayer), {})  # ty: ignore[inconsistent-mro]
     except TypeError:
         class_creation_failed = True
     assert class_creation_failed is True

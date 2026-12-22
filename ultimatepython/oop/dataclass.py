@@ -88,7 +88,7 @@ def main() -> None:
     config = ServerConfig("127.0.0.1", 8080)
     mutation_failed = False
     try:
-        config.port = 9090  # type: ignore[misc]
+        config.port = 9090  # ty: ignore[invalid-assignment]
     except FrozenInstanceError:
         mutation_failed = True
     assert mutation_failed is True
@@ -104,7 +104,7 @@ def main() -> None:
     # Keyword-only enforcement ensures clear call sites
     positional_failed = False
     try:
-        InventoryItem("Monitor", 299.99)  # type: ignore[misc]
+        InventoryItem("Monitor", 299.99)  # ty: ignore[missing-argument, too-many-positional-arguments]
     except TypeError:
         positional_failed = True
     assert positional_failed is True

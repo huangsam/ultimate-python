@@ -54,8 +54,8 @@ fi
 # Verify README translations consistency
 "$PYTHON_EXEC" check_readmes.py
 
-# Type check with mypy
-"$PYTHON_EXEC" -m mypy ultimatepython check_readmes.py runner.py
+# Type check with ty
+"$VENV_DIR/bin/ty" check ultimatepython check_readmes.py runner.py
 
 # Coverage
 "$PYTHON_EXEC" -m coverage run runner.py

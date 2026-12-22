@@ -92,7 +92,7 @@ def main() -> None:
     # 8. Type safety: Unions require both operands to be dict instances
     error_raised = False
     try:
-        dict1 | [("c", 3)]  # type: ignore [operator]
+        dict1 | [("c", 3)]  # ty: ignore[unsupported-operator]
     except TypeError:
         error_raised = True
     assert error_raised is True

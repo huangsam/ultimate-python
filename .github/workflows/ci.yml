@@ -40,9 +40,9 @@ jobs:
       - name: Verify README consistency
         run: |
           python check_readmes.py
-      - name: Type check with mypy
+      - name: Type check with ty
         run: |
-          mypy ultimatepython
+          ty check ultimatepython
       - name: Run tests and report with coverage
         run: |
           coverage run runner.py

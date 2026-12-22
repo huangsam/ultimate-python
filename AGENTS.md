@@ -11,7 +11,7 @@
 
 Run `./pre-commit.sh` to run the full Python verification suite:
 - **Lint & Format**: `ruff check` and `ruff format`
-- **Type Checking**: `mypy ultimatepython check_readmes.py runner.py`
+- **Type Checking**: `ty check ultimatepython check_readmes.py runner.py`
 - **README Sync**: `python check_readmes.py` (verifies header hierarchy and lesson links)
 - **Tests & Coverage**: `coverage run runner.py` and `coverage report` (target >= 80%)
 - **Single Lesson**: `python ultimatepython/<category>/<module>.py`
