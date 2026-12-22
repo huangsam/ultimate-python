@@ -24,43 +24,23 @@ print("Guía de estudio 'Python Definitivo'")
 
 ## Motivación
 
-Creé este repositorio de GitHub para compartir lo que he aprendido sobre [Python](https://www.python.org/)
-durante más de 10 años usándolo como graduado universitario, empleado en grandes empresas y como contribuidor
-de código abierto en repositorios como [Celery](https://github.com/celery/celery) y
-[Full Stack Python](https://github.com/mattmakai/fullstackpython.com).
-Espero ver a más personas aprendiendo Python y persiguiendo su pasión a través de él. 🎓
+Creé este repositorio de GitHub para compartir lo que he aprendido sobre [Python](https://www.python.org/) durante más de 10 años usándolo como graduado universitario, empleado en grandes empresas y como contribuidor de código abierto en repositorios como [Celery](https://github.com/celery/celery) y [Full Stack Python](https://github.com/mattmakai/fullstackpython.com). Espero ver a más personas aprendiendo Python y persiguiendo su pasión a través de él. 🎓
 
 ## Objetivos
 
 Estos son los objetivos principales de esta guía:
 
-🏆 **Servir como un recurso** para principiantes de Python que prefieren aprender de forma práctica.
-Este repositorio contiene una colección de módulos independientes que pueden ejecutarse en
-un IDE como [PyCharm](https://www.jetbrains.com/pycharm/) o en el navegador a través de GitHub Codespaces.
-Incluso una terminal sencilla funcionará con los ejemplos.
-La mayoría de las líneas de código tienen comentarios útiles que guían al lector paso a paso.
-Se anima a los usuarios a modificar el código fuente en cualquier parte siempre y cuando las rutinas
-principales (`main`) no se eliminen y los programas se ejecuten con éxito tras cada cambio (ver [runner.py](runner.py)).
+🏆 **Servir como un recurso** para principiantes de Python que prefieren aprender de forma práctica. Este repositorio contiene una colección de módulos independientes que pueden ejecutarse en un IDE como [PyCharm](https://www.jetbrains.com/pycharm/) o en el navegador a través de GitHub Codespaces. Incluso una terminal sencilla funcionará con los ejemplos. La mayoría de las líneas de código tienen comentarios útiles que guían al lector paso a paso. Se anima a los usuarios a modificar el código fuente en cualquier parte siempre y cuando las rutinas principales (`main`) no se eliminen y los programas se ejecuten con éxito tras cada cambio (ver [runner.py](runner.py)).
 
-🏆 **Servir como una guía pura** para aquellos que quieren reforzar los conceptos base de
-Python. Se utilizan solo las [librerías integradas](https://docs.python.org/3/library/) para que
-estos conceptos puedan adquirirse sin el esfuerzo de aprender conocimientos de dominios específicos.
-Por ello no se han instalado librerías ni frameworks de código abierto populares (como `sqlalchemy`,
-`requests`, `pandas`). No obstante, leer el código fuente de estos frameworks es inspirador y altamente
-recomendado si tu objetivo es convertirte en un verdadero
-[Pythonista](https://www.urbandictionary.com/define.php?term=pythonista).
+🏆 **Servir como una guía pura** para aquellos que quieren reforzar los conceptos base de Python. Se utilizan solo las [librerías integradas](https://docs.python.org/3/library/) para que estos conceptos puedan adquirirse sin el esfuerzo de aprender conocimientos de dominios específicos. Por ello no se han instalado librerías ni frameworks de código abierto populares (como `sqlalchemy`, `requests`, `pandas`). No obstante, leer el código fuente de estos frameworks es inspirador y altamente recomendado si tu objetivo es convertirte en un verdadero [Pythonista](https://www.urbandictionary.com/define.php?term=pythonista).
 
 ## Empezando
 
 [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/huangsam/ultimate-python)
 
-Haz clic en la imagen de arriba para crear un entorno de trabajo en el navegador sin necesidad
-de tener Git y Python instalados en tu equipo local. Si estos requisitos ya se cumplen,
-puedes clonar el repositorio directamente.
+Haz clic en la imagen de arriba para crear un entorno de trabajo en el navegador sin necesidad de tener Git y Python instalados en tu equipo local. Si estos requisitos ya se cumplen, puedes clonar el repositorio directamente.
 
-Una vez que tengas acceso al repositorio, estás listo para aprender de los módulos independientes.
-Para aprovechar al máximo cada módulo, lee su código y ejecútalo.
-Hay dos maneras de ejecutar los módulos:
+Una vez que tengas acceso al repositorio, estás listo para aprender de los módulos independientes. Para aprovechar al máximo cada módulo, lee su código y ejecútalo. Hay dos maneras de ejecutar los módulos:
 
 1. Ejecuta un solo módulo: `python ultimatepython/fundamentals/variable.py`
 2. Ejecuta todos los módulos: `python runner.py`

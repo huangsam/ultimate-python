@@ -24,46 +24,23 @@ print("Guide d’étude Python ultime")
 
 ## Motivation
 
-J’ai créé ce dépôt GitHub pour partager ce que j’ai appris sur le [cœur de Python](https://www.python.org/)
-au cours de plus de 10 années d’utilisation, en tant que diplômé universitaire, employé
-dans de grandes entreprises et contributeur open-source à des dépôts tels que
-[Celery](https://github.com/celery/celery) et
-[Full Stack Python](https://github.com/mattmakai/fullstackpython.com).
-J’espère voir de plus en plus de personnes apprendre Python et poursuivre leurs passions
-grâce à ce langage. 🎓
+J’ai créé ce dépôt GitHub pour partager ce que j’ai appris sur le [cœur de Python](https://www.python.org/) au cours de plus de 10 années d’utilisation, en tant que diplômé universitaire, employé dans de grandes entreprises et contributeur open-source à des dépôts tels que [Celery](https://github.com/celery/celery) et [Full Stack Python](https://github.com/mattmakai/fullstackpython.com). J’espère voir de plus en plus de personnes apprendre Python et poursuivre leurs passions grâce à ce langage. 🎓
 
 ## Objectifs
 
 Voici les principaux objectifs de ce guide :
 
-🏆 **Servir de ressource** pour les débutants en Python qui préfèrent apprendre de manière pratique.
-Ce dépôt contient une collection de modules indépendants pouvant être exécutés dans un IDE
-comme [PyCharm](https://www.jetbrains.com/pycharm/) ou dans le navigateur via GitHub Codespaces. Même un simple terminal suffit
-pour exécuter les exemples. La plupart des lignes contiennent des commentaires détaillés
-qui guident le lecteur pas à pas.
-Les utilisateurs sont encouragés à modifier le code source à leur guise tant que les
-fonctions `main` ne sont pas supprimées et que les programmes
-[s’exécutent correctement](runner.py) après chaque modification.
+🏆 **Servir de ressource** pour les débutants en Python qui préfèrent apprendre de manière pratique. Ce dépôt contient une collection de modules indépendants pouvant être exécutés dans un IDE comme [PyCharm](https://www.jetbrains.com/pycharm/) ou dans le navigateur via GitHub Codespaces. Même un simple terminal suffit pour exécuter les exemples. La plupart des lignes contiennent des commentaires détaillés qui guident le lecteur pas à pas. Les utilisateurs sont encouragés à modifier le code source à leur guise tant que les fonctions `main` ne sont pas supprimées et que les programmes [s’exécutent correctement](runner.py) après chaque modification.
 
-🏆 **Servir de guide de référence** pour ceux qui souhaitent revoir les concepts fondamentaux de Python.
-Seules les [bibliothèques intégrées](https://docs.python.org/3/library/) sont utilisées afin de
-présenter les concepts sans dépendre de notions spécifiques à un domaine. Ainsi, les
-bibliothèques open-source populaires comme `sqlalchemy`, `requests` ou `pandas`
-ne sont pas installées.
-Cependant, lire le code source de ces frameworks est fortement recommandé
-si ton objectif est de devenir un véritable
-[Pythonista](https://www.urbandictionary.com/define.php?term=pythonista).
+🏆 **Servir de guide de référence** pour ceux qui souhaitent revoir les concepts fondamentaux de Python. Seules les [bibliothèques intégrées](https://docs.python.org/3/library/) sont utilisées afin de présenter les concepts sans dépendre de notions spécifiques à un domaine. Ainsi, les bibliothèques open-source populaires comme `sqlalchemy`, `requests` ou `pandas` ne sont pas installées. Cependant, lire le code source de ces frameworks est fortement recommandé si ton objectif est de devenir un véritable [Pythonista](https://www.urbandictionary.com/define.php?term=pythonista).
 
 ## Pour commencer
 
 [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/huangsam/ultimate-python)
 
-Clique sur le badge ci-dessus pour lancer un environnement fonctionnel dans ton navigateur
-sans avoir besoin d’installer Git ou Python localement.
-Si ces outils sont déjà installés, tu peux cloner directement le dépôt.
+Clique sur le badge ci-dessus pour lancer un environnement fonctionnel dans ton navigateur sans avoir besoin d’installer Git ou Python localement. Si ces outils sont déjà installés, tu peux cloner directement le dépôt.
 
-Une fois le dépôt accessible, tu es prêt à apprendre à partir des modules indépendants.
-Pour tirer le meilleur parti de chaque module, lis le code et exécute-le.
+Une fois le dépôt accessible, tu es prêt à apprendre à partir des modules indépendants. Pour tirer le meilleur parti de chaque module, lis le code et exécute-le.
 
 Deux méthodes sont possibles :
 

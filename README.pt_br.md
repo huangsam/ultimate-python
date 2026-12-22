@@ -24,22 +24,15 @@ print("Ultimate Python - O seu guia de estudos de Python definitivo")
 
 ## Motivação
 
-Criei este repositório no GitHub para compartilhar o que aprendi sobre o [núcleo do Python](https://www.python.org/) ao longo de mais de 10 anos de uso como graduado universitário, funcionário de grandes empresas e contribuidor de repositórios open-source como [Celery](https://github.com/celery/celery) e
-[Full Stack Python](https://github.com/mattmakai/fullstackpython.com).
-Estou ansioso para ver mais pessoas aprendendo Python e buscando suas paixões com ele. 🎓
+Criei este repositório no GitHub para compartilhar o que aprendi sobre o [núcleo do Python](https://www.python.org/) ao longo de mais de 10 anos de uso como graduado universitário, funcionário de grandes empresas e contribuidor de repositórios open-source como [Celery](https://github.com/celery/celery) e [Full Stack Python](https://github.com/mattmakai/fullstackpython.com). Estou ansioso para ver mais pessoas aprendendo Python e buscando suas paixões com ele. 🎓
 
 ## Objetivos
 
 Aqui estão os principais objetivos da criação deste guia:
 
-🏆 **Servir como um recurso** para iniciantes em Python que preferem aprender na prática.
-Este repositório possui uma coleção de módulos independentes que podem ser executados em uma IDE como [PyCharm](https://www.jetbrains.com/pycharm/) ou no navegador através do GitHub Codespaces. Até mesmo um terminal simples funcionará com os exemplos.
-A maioria das linhas possui comentários cuidadosamente elaborados que guiam o leitor passo a passo sobre o que os programas estão fazendo. Os usuários são incentivados a modificar o código-fonte em qualquer parte, desde que as rotinas `main` não sejam excluídas e [sejam executadas com sucesso](runner.py) após cada alteração.
+🏆 **Servir como um recurso** para iniciantes em Python que preferem aprender na prática. Este repositório possui uma coleção de módulos independentes que podem ser executados em uma IDE como [PyCharm](https://www.jetbrains.com/pycharm/) ou no navegador através do GitHub Codespaces. Até mesmo um terminal simples funcionará com os exemplos. A maioria das linhas possui comentários cuidadosamente elaborados que guiam o leitor passo a passo sobre o que os programas estão fazendo. Os usuários são incentivados a modificar o código-fonte em qualquer parte, desde que as rotinas `main` não sejam excluídas e [sejam executadas com sucesso](runner.py) após cada alteração.
 
-🏆 **Servir como um guia puro** para quem quer revisitar os conceitos fundamentais de Python.
-Apenas [bibliotecas integradas](https://docs.python.org/3/library/) são utilizadas para que esses conceitos possam ser transmitidos sem a sobrecarga de conceitos específicos de domínio.
-Dessa forma, bibliotecas e frameworks populares de código aberto (como `sqlalchemy`, `requests`,
-`pandas`) não são instalados. No entanto, ler o código-fonte desses frameworks é inspirador e altamente recomendado se o seu objetivo é se tornar um verdadeiro [Pythonista](https://www.urbandictionary.com/define.php?term=pythonista).
+🏆 **Servir como um guia puro** para quem quer revisitar os conceitos fundamentais de Python. Apenas [bibliotecas integradas](https://docs.python.org/3/library/) são utilizadas para que esses conceitos possam ser transmitidos sem a sobrecarga de conceitos específicos de domínio. Dessa forma, bibliotecas e frameworks populares de código aberto (como `sqlalchemy`, `requests`, `pandas`) não são instalados. No entanto, ler o código-fonte desses frameworks é inspirador e altamente recomendado se o seu objetivo é se tornar um verdadeiro [Pythonista](https://www.urbandictionary.com/define.php?term=pythonista).
 
 ## Começando
 

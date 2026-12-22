@@ -24,34 +24,23 @@ print("Ultimate Python 학습 가이드")
 
 ## 동기
 
-이 GitHub 저장소는 대학 졸업 후, 대규모 회사에서 근무하면서
-그리고 [Celery](https://github.com/celery/celery)와 [Full Stack Python](https://github.com/mattmakai/fullstackpython.com) 같은 오픈소스 프로젝트에 기여하면서
-지난 10년 이상 동안 배운 [핵심 Python](https://www.python.org/)에 대한 지식을 공유하기 위해 만들었습니다.
-저는 더 많은 사람들이 Python을 배우고 자신의 열정을 추구하길 기대합니다. 🎓
+이 GitHub 저장소는 대학 졸업 후, 대규모 회사에서 근무하면서 그리고 [Celery](https://github.com/celery/celery)와 [Full Stack Python](https://github.com/mattmakai/fullstackpython.com) 같은 오픈소스 프로젝트에 기여하면서 지난 10년 이상 동안 배운 [핵심 Python](https://www.python.org/)에 대한 지식을 공유하기 위해 만들었습니다. 저는 더 많은 사람들이 Python을 배우고 자신의 열정을 추구하길 기대합니다. 🎓
 
 ## 목표
 
 이 가이드를 만드는 주요 목표는 다음과 같습니다:
 
-🏆 실습 학습을 선호하는 Python 초보자를 위한 **학습 자료를 제공합니다.**
-이 저장소에는 [PyCharm](https://www.jetbrains.com/pycharm/)과 같은 IDE 및 GitHub Codespaces를 통한 브라우저에서 실행할 수 있는 독립형 모듈 모음이 있습니다. 기본 터미널에서도 예제를 실행할 수 있습니다.
-대부분의 코드 줄에는 프로그램이 단계별로 어떤 작업을 수행하는지 설명하는 꼼꼼한 주석이 달려 있습니다.
-`main` 루틴을 삭제하지 않고 각 변경 후 [성공적으로 실행](runner.py)되기만 하면 소스 코드를 자유롭게 수정할 수 있습니다.
+🏆 실습 학습을 선호하는 Python 초보자를 위한 **학습 자료를 제공합니다.** 이 저장소에는 [PyCharm](https://www.jetbrains.com/pycharm/)과 같은 IDE 및 GitHub Codespaces를 통한 브라우저에서 실행할 수 있는 독립형 모듈 모음이 있습니다. 기본 터미널에서도 예제를 실행할 수 있습니다. 대부분의 코드 줄에는 프로그램이 단계별로 어떤 작업을 수행하는지 설명하는 꼼꼼한 주석이 달려 있습니다. `main` 루틴을 삭제하지 않고 각 변경 후 [성공적으로 실행](runner.py)되기만 하면 소스 코드를 자유롭게 수정할 수 있습니다.
 
-🏆 핵심 Python 개념을 복습하고 싶은 사람들을 위한 **순수 가이드를 제공합니다.**
-여기서는 오직 [내장 라이브러리](https://docs.python.org/3/library/)만을 사용하여 특정 도메인 개념에 대한 부담 없이 핵심 개념을 전달합니다.
-따라서 유명한 오픈소스 라이브러리와 프레임워크(`sqlalchemy`, `requests`, `pandas` 등)는 설치되어 있지 않습니다.
-하지만 진정한 [Pythonista](https://www.urbandictionary.com/define.php?term=pythonista)가 되는 것이 목표라면 이러한 프레임워크의 소스 코드를 읽어보는 것도 큰 영감이 되며 적극 권장됩니다.
+🏆 핵심 Python 개념을 복습하고 싶은 사람들을 위한 **순수 가이드를 제공합니다.** 여기서는 오직 [내장 라이브러리](https://docs.python.org/3/library/)만을 사용하여 특정 도메인 개념에 대한 부담 없이 핵심 개념을 전달합니다. 따라서 유명한 오픈소스 라이브러리와 프레임워크(`sqlalchemy`, `requests`, `pandas` 등)는 설치되어 있지 않습니다. 하지만 진정한 [Pythonista](https://www.urbandictionary.com/define.php?term=pythonista)가 되는 것이 목표라면 이러한 프레임워크의 소스 코드를 읽어보는 것도 큰 영감이 되며 적극 권장됩니다.
 
 ## 시작하기
 
 [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/huangsam/ultimate-python)
 
-로컬 컴퓨터에 Git 및 Python을 설치하지 않고도 브라우저에서 작업 환경을 시작하려면 위의 배지를 클릭하세요. 이러한
-요구 사항이 이미 충족된 경우, 저장소를 바로 clone해도 됩니다.
+로컬 컴퓨터에 Git 및 Python을 설치하지 않고도 브라우저에서 작업 환경을 시작하려면 위의 배지를 클릭하세요. 이러한 요구 사항이 이미 충족된 경우, 저장소를 바로 clone해도 됩니다.
 
-저장소에 접근할 수 있게 되면 독립형 모듈로 학습할 준비가 된 것입니다. 각 모듈을 최대한 활용하려면 모듈 코드를
-읽고 실행하세요. 모듈을 실행하는 두 가지 방법이 있습니다:
+저장소에 접근할 수 있게 되면 독립형 모듈로 학습할 준비가 된 것입니다. 각 모듈을 최대한 활용하려면 모듈 코드를 읽고 실행하세요. 모듈을 실행하는 두 가지 방법이 있습니다:
 
 1. 단일 모듈 실행: `python ultimatepython/fundamentals/variable.py`
 2. 전체 모듈 실행: `python runner.py`

@@ -24,45 +24,23 @@ print("Ultimate Python study guide")
 
 ## Motivation
 
-I created this GitHub repo to share what I've learned about [core Python](https://www.python.org/)
-over the past 10+ years of using it as a college graduate, an employee at
-large-scale companies and an open-source contributor of repositories like
-[Celery](https://github.com/celery/celery) and
-[Full Stack Python](https://github.com/mattmakai/fullstackpython.com).
-I look forward to seeing more people learn Python and pursue their passions
-through it. 🎓
+I created this GitHub repo to share what I've learned about [core Python](https://www.python.org/) over the past 10+ years of using it as a college graduate, an employee at large-scale companies and an open-source contributor of repositories like [Celery](https://github.com/celery/celery) and [Full Stack Python](https://github.com/mattmakai/fullstackpython.com). I look forward to seeing more people learn Python and pursue their passions through it. 🎓
 
 ## Goals
 
 Here are the primary goals of creating this guide:
 
-🏆 **Serve as a resource** for Python newcomers who prefer to learn hands-on.
-This repository has a collection of standalone modules which can be run in an IDE
-like [PyCharm](https://www.jetbrains.com/pycharm/) or in the browser via GitHub Codespaces.
-Even a plain old terminal will work with the examples. Most lines have carefully crafted
-comments which guide a reader through what the programs are doing step-by-step. Users
-are encouraged to modify source code anywhere as long as the `main` routines are not
-deleted and [run successfully](runner.py) after each change.
+🏆 **Serve as a resource** for Python newcomers who prefer to learn hands-on. This repository has a collection of standalone modules which can be run in an IDE like [PyCharm](https://www.jetbrains.com/pycharm/) or in the browser via GitHub Codespaces. Even a plain old terminal will work with the examples. Most lines have carefully crafted comments which guide a reader through what the programs are doing step-by-step. Users are encouraged to modify source code anywhere as long as the `main` routines are not deleted and [run successfully](runner.py) after each change.
 
-🏆 **Serve as a pure guide** for those who want to revisit core Python concepts.
-Only [builtin libraries](https://docs.python.org/3/library/) are leveraged so that
-these concepts can be conveyed without the overhead of domain-specific concepts. As
-such, popular open-source libraries and frameworks (i.e. `sqlalchemy`, `requests`,
-`pandas`) are not installed. However, reading the source code in these frameworks is
-inspiring and highly encouraged if your goal is to become a true
-[Pythonista](https://www.urbandictionary.com/define.php?term=pythonista).
+🏆 **Serve as a pure guide** for those who want to revisit core Python concepts. Only [builtin libraries](https://docs.python.org/3/library/) are leveraged so that these concepts can be conveyed without the overhead of domain-specific concepts. As such, popular open-source libraries and frameworks (i.e. `sqlalchemy`, `requests`, `pandas`) are not installed. However, reading the source code in these frameworks is inspiring and highly encouraged if your goal is to become a true [Pythonista](https://www.urbandictionary.com/define.php?term=pythonista).
 
 ## Getting started
 
 [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/huangsam/ultimate-python)
 
-Click the badge above to spin up a working environment in the browser without
-needing Git and Python installed on your local machine. If these requirements
-are already met, feel free to clone the repository directly.
+Click the badge above to spin up a working environment in the browser without needing Git and Python installed on your local machine. If these requirements are already met, feel free to clone the repository directly.
 
-Once the repository is accessible, you are ready to learn from the standalone
-modules. To get the most out of each module, read the module code and run it.
-There are two ways of running the modules:
+Once the repository is accessible, you are ready to learn from the standalone modules. To get the most out of each module, read the module code and run it. There are two ways of running the modules:
 
 1. Run a single module: `python ultimatepython/fundamentals/variable.py`
 2. Run all of the modules: `python runner.py`
