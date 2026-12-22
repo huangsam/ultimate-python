@@ -22,7 +22,7 @@ uv run --locked ruff format --check
 uv run --locked python check_readmes.py
 
 # Type check with ty
-uv run --locked ty check ultimatepython check_readmes.py runner.py
+uv run --locked ty check ultimatepython check_readmes.py runner.py ui/parse_lessons.py
 
 # Coverage
 uv run --locked coverage run runner.py

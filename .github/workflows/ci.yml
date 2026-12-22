@@ -40,7 +40,7 @@ jobs:
           uv run --locked python check_readmes.py
       - name: Type check with ty
         run: |
-          uv run --locked ty check ultimatepython
+          uv run --locked ty check ultimatepython check_readmes.py runner.py ui/parse_lessons.py
       - name: Run tests and report with coverage
         run: |
           uv run --locked coverage run runner.py
